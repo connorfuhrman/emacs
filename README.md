@@ -29,7 +29,7 @@
     <img src="https://img.shields.io/badge/emacs--overlay-enabled-blue?style=for-the-badge" alt="emacs-overlay" />
   </a>
   <a href="LICENSE">
-    <img src="https://img.shields.io/badge/license-personal-lightgrey?style=for-the-badge" alt="personal config" />
+    <img src="https://img.shields.io/badge/license-MITNC--1.0-yellow?style=for-the-badge" alt="MITNC-1.0" />
   </a>
   <a href="https://buildkite.com/connor-m-fuhrman/emacs">
     <img src="https://badge.buildkite.com/connor-m-fuhrman-emacs.svg" alt="Buildkite CI" />
@@ -104,6 +104,7 @@ nix build .#emacs-nox      # terminal
 │   └── markdown.md        # Markdown visuals docs
 ├── nix/                   # flake modules (packages, overlay, fmt)
 ├── flake.nix
+├── LICENSE
 └── README.md
 ```
 
@@ -131,3 +132,9 @@ nix build .#emacs-nox      # terminal
 | **build aarch64-linux packages** | Every `flake.packages.aarch64-linux.*` output (after Darwin) |
 
 Pipeline config lives in `.buildkite/`.
+
+---
+
+## License
+
+This repository is licensed under the **MIT + NO CLAUDE License** (MITNC-1.0, SPDX `LicenseRef-MITNC-1.0`). See [LICENSE](LICENSE) for the full text.
